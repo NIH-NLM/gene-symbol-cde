@@ -1,0 +1,12 @@
+name: gene-symbol-cde
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - requests
+  - typer
+  - pytest
+  - sphinx
+  - sphinx-rtd-theme
+  - myst-parser
+  - pip

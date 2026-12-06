@@ -1,0 +1,18 @@
+{
+ "strand": -1,
+ "description": "C-X-C motif chemokine ligand 10 [Source:HGNC Symbol;Acc:HGNC:10637]",
+ "display_name": "CXCL10",
+ "start": 76021118,
+ "source": "ensembl_havana",
+ "logic_name": "ensembl_havana_gene_homo_sapiens",
+ "assembly_name": "GRCh38",
+ "end": 76023518,
+ "species": "homo_sapiens",
+ "id": "ENSG00000169245",
+ "canonical_transcript": "ENST00000306602.3",
+ "db_type": "core",
+ "version": 7,
+ "biotype": "protein_coding",
+ "object_type": "Gene",
+ "seq_region_name": "4"
+}

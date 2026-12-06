@@ -1,0 +1,84 @@
+{
+ "responseHeader": {
+  "status": 0,
+  "QTime": 1
+ },
+ "response": {
+  "numFound": 1,
+  "start": 0,
+  "numFoundExact": true,
+  "docs": [
+   {
+    "entrez_id": "3627",
+    "ccds_id": [
+     "CCDS43240"
+    ],
+    "omim_id": [
+     "147310"
+    ],
+    "date_modified": "2023-01-20T00:00:00Z",
+    "mane_select": [
+     "ENST00000306602.3",
+     "NM_001565.4"
+    ],
+    "locus_group": "protein-coding gene",
+    "uniprot_ids": [
+     "P02778"
+    ],
+    "prev_name": [
+     "small inducible cytokine subfamily B (Cys-X-Cys), member 10",
+     "chemokine (C-X-C motif) ligand 10"
+    ],
+    "name": "C-X-C motif chemokine ligand 10",
+    "pubmed_id": [
+     2437586,
+     3925348
+    ],
+    "ena": [
+     "X02530"
+    ],
+    "rgd_id": [
+     "RGD:620209"
+    ],
+    "symbol": "CXCL10",
+    "mgd_id": [
+     "MGI:1352450"
+    ],
+    "gene_group": [
+     "Chemokine ligands"
+    ],
+    "iuphar": "HGNC:10637",
+    "status": "Approved",
+    "refseq_accession": [
+     "NM_001565"
+    ],
+    "gene_group_id": [
+     483
+    ],
+    "hgnc_id": "HGNC:10637",
+    "date_name_changed": "2016-03-01T00:00:00Z",
+    "vega_id": "OTTHUMG00000160887",
+    "ucsc_id": "uc003hjl.5",
+    "ensembl_gene_id": "ENSG00000169245",
+    "alias_symbol": [
+     "IFI10",
+     "IP-10",
+     "crg-2",
+     "mob-1",
+     "C7",
+     "gIP-10"
+    ],
+    "uuid": "92647109-2a8e-4077-9288-2421bf36f1d7",
+    "date_symbol_changed": "2002-08-23T00:00:00Z",
+    "locus_type": "gene with protein product",
+    "date_approved_reserved": "1999-12-09T00:00:00Z",
+    "prev_symbol": [
+     "INP10",
+     "SCYB10"
+    ],
+    "agr": "HGNC:10637",
+    "location": "4q21.1"
+   }
+  ]
+ }
+}

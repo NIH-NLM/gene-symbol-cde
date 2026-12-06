@@ -1,0 +1,11 @@
+{
+ "entryType": "UniProtKB reviewed (Swiss-Prot)",
+ "primaryAccession": "P02778",
+ "entryAudit": {
+  "firstPublicDate": "1986-07-21",
+  "lastAnnotationUpdateDate": "2026-11-04",
+  "lastSequenceUpdateDate": "2002-06-20",
+  "entryVersion": 236,
+  "sequenceVersion": 2
+ }
+}

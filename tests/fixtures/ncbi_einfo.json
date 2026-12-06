@@ -1,0 +1,15 @@
+{
+ "header": {
+  "type": "einfo",
+  "version": "0.3"
+ },
+ "einforesult": {
+  "dbinfo": [
+   {
+    "dbname": "gene",
+    "dbbuild": "Build261202-0050m.1",
+    "lastupdate": "2026/12/02 11:08"
+   }
+  ]
+ }
+}
