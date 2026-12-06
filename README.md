@@ -1,3 +1,5 @@
+[![Tests](https://github.com/NIH-NLM/gene-symbol-cde/actions/workflows/tests.yml/badge.svg)](https://github.com/NIH-NLM/gene-symbol-cde/actions/workflows/tests.yml)
+
 # gene-symbol-cde
 
 Given gene symbols, writes one row for each gene, cross-referencing GENCODE, Ensembl, NCBI Gene, HGNC and UniProt, with the version of each source.
