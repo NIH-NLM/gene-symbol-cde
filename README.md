@@ -1,4 +1,5 @@
 [![Tests](https://github.com/NIH-NLM/gene-symbol-cde/actions/workflows/tests.yml/badge.svg)](https://github.com/NIH-NLM/gene-symbol-cde/actions/workflows/tests.yml)
+[![Build and Deploy Sphinx Documentation](https://github.com/NIH-NLM/gene-symbol-cde/actions/workflows/docs.yml/badge.svg)](https://github.com/NIH-NLM/gene-symbol-cde/actions/workflows/docs.yml)
 
 # gene-symbol-cde
 
